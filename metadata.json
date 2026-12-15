@@ -1,0 +1,6 @@
+{
+  "name": "PocketKit",
+  "description": "Everyday pocket utility suite with a smart calculator, unit converter, bill splitter, and focus timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

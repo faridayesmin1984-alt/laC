@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">PocketKit</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_converter">Converter</string>
+    <string name="nav_splitter">Split Bill</string>
+    <string name="nav_timer">Timer</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_history">History</string>
+    <string name="action_copy">Copy result</string>
+    <string name="action_share">Share summary</string>
+    <string name="action_swap">Swap units</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_close">Close</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="calculator_empty_history">No calculations yet. Tap = to save results here.</string>
+    <string name="calculator_history_title">Session History</string>
+    <string name="converter_from">From</string>
+    <string name="converter_to">To</string>
+    <string name="splitter_bill_label">Bill Amount</string>
+    <string name="splitter_tip_label">Tip Percentage</string>
+    <string name="splitter_people_label">Split Between</string>
+    <string name="splitter_round_up">Round up per person</string>
+    <string name="splitter_per_person">Per Person</string>
+    <string name="splitter_tip_amount">Tip</string>
+    <string name="splitter_total_amount">Total</string>
+    <string name="timer_mode_stopwatch">Stopwatch</string>
+    <string name="timer_mode_countdown">Countdown</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_resume">Resume</string>
+    <string name="timer_reset">Reset</string>
+    <string name="timer_lap">Lap</string>
+    <string name="timer_done">Time is up!</string>
+    <string name="settings_title">Preferences</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_haptics">Haptic feedback</string>
+    <string name="settings_precision">Decimal precision</string>
+</resources>

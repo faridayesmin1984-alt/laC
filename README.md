@@ -1,11 +1,19 @@
-<div align="center">
+# PocketKit
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+PocketKit is a fast, native Android utility toolkit built with Kotlin, Jetpack Compose, and Material 3.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Calculator**: Tactile keypad with live expression preview, order-of-operations parser, parentheses, percentage support, clipboard copy, and session history.
+- **Unit Converter**: Instant bidirectional conversion across Length, Weight, Temperature, Area, Volume, and Data.
+- **Bill & Tip Splitter**: Live per-person breakdown, tip presets and slider, people stepper, round-up toggle, and native share summary.
+- **Timer & Stopwatch**: Centisecond stopwatch with lap splits and animated circular countdown timer with presets.
+- **Preferences**: Theme selection (System / Light / Dark), haptic feedback toggle, and decimal precision persisted via Jetpack DataStore.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- Kotlin + Jetpack Compose + Material 3
+- MVVM (`AndroidViewModel` + `StateFlow`)
+- Jetpack DataStore Preferences
+- Robolectric + JUnit 4 for local JVM & Compose UI testing
+- GitHub Actions CI/CD (`.github/workflows/android.yml`)
